@@ -6,7 +6,7 @@
   "codeowners": [
     "@JurajNyiri"
   ],
-  "version": "7.3.13+pheoxy.h200.1",
+  "version": "7.3.13+pheoxy.h200.2",
   "requirements": [
     "pytapo @ https://github.com/Pheoxy/pytapo/archive/f85e913a7725a98d5a78d7035e1dd9460157dcf6.zip",
     "python-kasa[speedups]>=0.10.2"
